@@ -52,6 +52,16 @@ To do this, simply configure the item `channel_brake` to the CRSF channel the sw
 
 If the switch channel output value is over 1500 microseconds (0% stick), then braking is enabled.
 
+## Arming and Disarming
+
+Like almost all other ESCs, this ESC firmware features arming and disarming. This means you must have a valid input signal and tell the ESC to "stop" first before the ESC will move. On this firmware, both motors must be simultaneously commanded to stop first in order to `arm`. If the ESC has LEDs, the LED colour and blink pattern will indicate the armed/disarmed status of the ESC.
+
+And the ESC will become disarmed if the input signal is lost (broken wire, radio lost power, etc).
+
+The arming parameters are configurable, you can edit the options `armdur` and `disarmtime` using [the configuration CLI](Configuration).
+
+This feature can also be disabled, but it is not recommended. This is a safety feature meant to prevent a robot from running away unexpectedly.
+
 ## Current Limiting
 
 Please be advised: only some ESCs have current sensors, and current limiting can only be used on ESCs with current sensors.
