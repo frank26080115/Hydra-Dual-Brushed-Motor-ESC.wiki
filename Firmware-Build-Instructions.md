@@ -37,7 +37,7 @@ Batch build will be slow as all the files need to be completely rebuilt for ever
 Compiler preprocessor defines that can be enabled or disabled to save memory:
 
  * `ENABLE_LED_BLINK` complex blinking behavior vs simple colours and simple blinks
- * `ENABLE_COMPILE_CLI` if the CLI is available, a ton of memory is used for `printf`
+ * `ENABLE_COMPILE_CLI` if the CLI is available, a ton of memory is used for `printf`. Disable this if the firmware needs to be locked-down
 
 I have fanagled around with a bunch of build options to minimize the final flash size. Also, I have removed all instances of `malloc` and `new`.
 
