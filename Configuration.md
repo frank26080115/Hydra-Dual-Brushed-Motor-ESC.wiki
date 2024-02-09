@@ -139,21 +139,9 @@ This will cause the ESC to enter into the AM32 bootloader.
 
 There are other items that are not always used, they are described in other usage guides, maybe the page on [fancy features](Fancy-Features)
 
-## Voltage Boosting During Runtime
+## Changing Settings On-The-Fly
 
-If you use the CRSF input mode, then you can configure a switch on your RC radio transmitter to change the voltage-splitting-mode live. The configuration item `vsplitmode` will not be used, and the switch will determine what voltage-splitting-mode you are operating in.
-
-This means you can be in the very linear (easy to use) half-voltage mode most of the time, but hit a button and have extra pushing power for your robot.
-
-To do this, simply configure the item `channel_mode` to the CRSF channel the switch is mapped to.
-
-The switch channel output value maps to the voltage-split-mode according to this table
-
-| switch value                        | voltage split mode |
-|-------------------------------------|--------------------|
-| < 1333 us (-33% stick)                | boosted almost always |
-| 1334 to 1666 us (-33% to +33% stick)  | half-voltage       |
-| 1667 us (+33% stick) >                | boosted while not turning |
+The voltage splitting mode and the braking mode can also be assigned to CRSF channels so that they can be adjusted on-the-fly. Please see [this page](Fancy-Features) about how.
 
 # Advanced Commands
 

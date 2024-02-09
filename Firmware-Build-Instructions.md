@@ -12,8 +12,7 @@ Install it to the path `C:\ProgramFiles\GNUArmEmbeddedToolchain\10.2021.10` (the
 
 ## Installing Make
 
-If you don't already have a copy of `make`, then the minimal way to get it is to download it from https://packages.msys2.org/package/make where it says `File:
-https:// ...`
+If you don't already have a copy of `make`, then the minimal way to get it is to download it from https://packages.msys2.org/package/make where it says `File: https://mirror.msys2.org/msys/x86_64/make-4.4.1-1-x86_64.pkg.tar.zst`, the version numbers might be different.
 
 Extract it, rename the `usr` directory to `msys-make`, and place it in `C:\ProgramFiles\msys-make`, and add `C:\ProgramFiles\msys-make\bin` to your system `PATH`
 
@@ -54,4 +53,4 @@ Helpful debugging constants:
 
 There is a `.cproject` file available to build the development board firmwares, this can be opened with STM32CubeIDE. This is useful for using the ST-Link debugger to debug the code. It is not meant for building actual ESC firmware.
 
-There are some `*.launch_` files available inside the `src-mcu` directory. Rename these to `*.launch` and then they can be imported into STM32CubeIDE as debugger configurations.
+There are some `*.launch_` files available inside the `src-mcu` directory. Rename these to `*.launch` and then they can be imported into STM32CubeIDE as debugger configurations. These configurations are likely out-of-date because the file name of the `*.elf` file inside will change as the project version is changing.

@@ -22,11 +22,11 @@ To do this, simply configure the item `channel_mode` to the CRSF channel the swi
 
 The switch channel output value maps to the voltage-split-mode according to this table
 
-| switch value                        | voltage split mode |
-|-------------------------------------|--------------------|
-| < 1333 us (-33% stick)                | boosted almost always |
-| 1334 to 1666 us (-33% to +33% stick)  | half-voltage       |
-| 1667 us (+33% stick) >                | boosted while not turning |
+| switch value                         | voltage split mode        |
+|--------------------------------------|---------------------------|
+| < 1333 us (-100% to -33% stick)      | boosted almost always     |
+| 1334 to 1666 us (-33% to +33% stick) | half-voltage              |
+| 1667 us (+33% to +100% stick) >      | boosted while not turning |
 
 ## Tank Drive Arcade Mixing
 
