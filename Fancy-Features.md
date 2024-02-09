@@ -4,7 +4,7 @@ Please recall what you have already read from the main [README](../blob/master/R
 
 There are three voltage splitting modes that split the voltage in different ways
 
-![](doc/imgs/operating_voltage_modes.png)
+![](imgs/operating_voltage_modes.png)
 
 Boosted-almost-always mode is probably preferred, it will attempt to maximize power output all the time.
 
