@@ -32,7 +32,7 @@ The PC app is provided for Windows called `hydra-fw-tool.exe`, packaged in the r
 
 ## Linux
 
-For Linux (and Mac?), the Python script is provided at [hydra-fw-tool.py](../tools/hydra-fw-tool.py). It is supposed to be run with Python 3.7 (and later), and it will automatically inform you about dependencies.
+For Linux (and Mac?), the Python script `hydra-fw-tool.py` is packaged in the release download. It is supposed to be run with Python 3.7 (and later), and it will automatically inform you about dependencies.
 
 Assuming you have Python 3.7 (or later) installed, `cd` navigate to where you've place the python script, and then run `python hydra-fw-tool.py`. Then follow the on-screen instructions. All you need to do is to tell it which serial port to use, and then tell it where the firmware `*.hex` file is.
 
