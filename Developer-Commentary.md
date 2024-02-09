@@ -164,6 +164,8 @@ Adding a bunch of `__attribute__((aligned(4)))` to my code helped, adding `-mno-
 
 I've ran into this before and another solution is to use the `armcc` compiler instead of GCC, which is rather expensive, but generates smaller binaries and avoids this alignment issue. The developers of AM32 firmware have repeatedly warned me against using GCC for unknown reasons.
 
+There are more "fun" problems I have encountered, and I am tracking them using [the GitHub issues list](https://github.com/frank26080115/Hydra-Dual-Brushed-Motor-ESC/issues?q=is%3Aissue+is%3Aclosed), the source code will have comments referring back to the individual issues.
+
 # Other: Why CRSF and not SBUS or IBUS
 
 CRSF is awesome, it is used by ExpressLRS because it is high speed, high precision, and it incorporates a CRC for data integrity. The radio receivers that output CRSF are the tiniest on the market.
