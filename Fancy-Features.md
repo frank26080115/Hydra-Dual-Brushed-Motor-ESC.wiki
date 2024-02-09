@@ -90,9 +90,17 @@ If your remotely controlled project requires some fancy LED lighting or otherwis
 
 More details about direct-PWM mode is on [this page](Direct-PWM-Mode)
 
+## CRSF Protocol
+
+CRSF is a serial protocol designed for low latency, high precision, high refresh rate control of racing drones. The data packets are protected by a CRC, which is nice as a safety feature. Using a digital serial protocol also increases the accuracy of the data compared to using RC PWM pulses, as there's no noise or jitter to worry about.
+
+Using a serial protocol instead of a traditional RC PWM pulse means one wire can carry 16 channels worth of information. This one wire can also be connected to multiple devices. The radio receivers that feature CRSF are ridiculously small as they are meant for drone racing.
+
+CRSF defaults to using a blistering fast 420000 baud rate. This is actually problematic for older 8-bit microcontrollers. That's why I've made the baud rate configurable. If somebody needs to digitally control the ESC from a 8-bit microcontroller, they can change the option `baud` using [the configuration CLI](Configuration).
+
 ## Tons of Configuration Options and Flexibility
 
-Don't worry, the default values should always be good.
+Don't worry, the default values should always be good. And there's no problem that can't be fixed with a factory reset, there's a command for that in [the CLI](Configuration).
 
 You do have the option to change the RC PWM pulse ranges, midpoint, and deadzone. You can also map just one input channel to both motor outputs. You can swap the outputs or invert the outputs.
 
