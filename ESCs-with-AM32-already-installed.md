@@ -12,4 +12,4 @@ It is much easier to just purchase ESCs that already have AM32 installed
 
 There may be other ones on the market.
 
-If there is one that's compatible with Hydra firmware (please see the criteria listed on the main [README](https://github.com/frank26080115/Hydra-Dual-Brushed-Motor-ESC/blob/master/README.md)), add it to the list.
+If there is one that's compatible with Hydra firmware (please see the criteria listed on the main [README](https://github.com/frank26080115/Hydra-Dual-Brushed-Motor-ESC/blob/master/README)), add it to the list.
