@@ -137,7 +137,7 @@ This will cause the ESC to enter into the AM32 bootloader.
 | `curlimki      ` | 0       | sint32      | PID constant I for the current limiting feature <br /> do not adjust |
 | `curlimkd      ` | 100     | percentage  | PID constant D for the current limiting feature <br /> do not adjust, 100% is default and ideal |
 
-There are other items that are not always used, they are described in other usage guides.
+There are other items that are not always used, they are described in other usage guides, maybe the page on [fancy features](Fancy-Features)
 
 ## Voltage Boosting During Runtime
 
