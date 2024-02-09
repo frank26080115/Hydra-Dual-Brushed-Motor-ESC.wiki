@@ -7,13 +7,13 @@ You need to do these calibrations in order to use the current limiting feature, 
 Prerequisites:
 
  * Hydra firmware is installed
- * you [understand how to use CLI mode](Configuration.md)
+ * you [understand how to use CLI mode](Configuration)
  * you have saved a copy of your original configuration values
  * you already figured out which phase is the common-shared phase
  * a motor (or another load) is connected between the common-shared phase and one of the other two phases
  * you have a multimeter, and understand how to measure voltage and current
 
-Later, you will be able use these sensors for [current limiting and low-battery limit](Current-Limiting-and-Low-Battery-Limit.md)
+Later, you will be able use these sensors for [current limiting and low-battery limit](Current-Limiting-and-Low-Battery-Limit)
 
 When you are in the CLI, start by entering the command `hwtest`. You will then be prompted to use a key to select the type of test.
 

@@ -83,7 +83,7 @@ Here's another example, the `SWC` is hard to read, but you can read `SWD` and ju
 
 # Finding the Common-Shared Phase
 
-I have moved the [guide on this topic to a separate page, please click here](Finding-Common-Shared-Phase.md)
+I have moved the [guide on this topic to a separate page, please click here](Finding-Common-Shared-Phase)
 
 # Sensor Calibration
 
@@ -91,4 +91,4 @@ Please understand that not all ESCs have voltage sensing or current sensing. If 
 
 You need to do these calibrations in order to use the current limiting feature, and low-battery limiting feature.
 
-I have moved the [sensor calibration guide to a separate page, please click here](Sensor-Calibration.md)
+I have moved the [sensor calibration guide to a separate page, please click here](Sensor-Calibration)

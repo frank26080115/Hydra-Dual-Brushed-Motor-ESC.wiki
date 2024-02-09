@@ -1,6 +1,6 @@
 # Installation of AM32
 
-It is much easier to just purchase ESCs that already have AM32 installed. This repo's [wiki has a page with a list](ESCs-with-AM32-already-installed.md) of ESCs with AM32 already installed.
+It is much easier to just purchase ESCs that already have AM32 installed. This repo's [wiki has a page with a list](ESCs-with-AM32-already-installed) of ESCs with AM32 already installed.
 
 If you want to install AM32 on your own, the original instructions are from the official AM32 project: https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/Hacking-Guide . My instructions below is similar and is focused on the latest software version from ST.
 
@@ -27,7 +27,7 @@ There are cheap places to buy a ST-Link
 
 # Step 1: find the SWD signals on the ESC
 
-I wrote an entire [guide on how to find the SWDIO and SWCLK signals (click here)](Other-Hardware-Hacking.md)
+I wrote an entire [guide on how to find the SWDIO and SWCLK signals (click here)](Other-Hardware-Hacking)
 
 # Step 2: Wiring
 
@@ -41,11 +41,11 @@ Using a combination of wires and soldering, connect everything as shown:
 
 ![](imgs/stlinkconnection.png)
 
-I wrote an entire [guide on how to find the SWDIO and SWCLK signals (click here)](Other-Hardware-Hacking.md)
+I wrote an entire [guide on how to find the SWDIO and SWCLK signals (click here)](Other-Hardware-Hacking)
 
 # Step 3: Downloading the AM32 Bootloader
 
-You need to know what the microcontroller is on the ESC, and which signal input pin it uses, I wrote an entire [guide on how (click here)](Other-Hardware-Hacking.md)
+You need to know what the microcontroller is on the ESC, and which signal input pin it uses, I wrote an entire [guide on how (click here)](Other-Hardware-Hacking)
 
 For STM32F051, download [one of the two bootloaders here](https://github.com/AlkaMotors/AM32_Bootloader_F051/releases/tag/v11)
 
@@ -141,4 +141,4 @@ Click `Start Programming`. The flashing process will start, and then you will ge
 
 You are done.
 
-Next step is to [install the Hydra firmware](Install-Firmware.md)
+Next step is to [install the Hydra firmware](Install-Firmware)

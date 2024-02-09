@@ -2,7 +2,7 @@
 
 Direct PWM mode is useful for when you just need to remotely drive the MOSFETs to provide voltage somehow. For example, if you want to control LEDs, maybe even a long RGB LED strip using a RC radio transmitter. There are three outputs on the ESC that can be independently controlled, so for a RGB LED strip, each colour can be individually controlled. There are other applications as well.
 
-You do need to first understand [how to configure Hydra firmware (click here)](Configuration.md)
+You do need to first understand [how to configure Hydra firmware (click here)](Configuration)
 
 First step is to configure the `vsplitmode` to `3`.
 

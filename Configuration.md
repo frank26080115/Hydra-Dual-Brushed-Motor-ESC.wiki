@@ -6,7 +6,7 @@ The CLI (command line interface) is how the user can configure the ESC, and also
 
 To install, update, and configure Hydra firmware, you must use a USB-linker meant for communicating with ESCs. These are used with AM32, BLHeli_32, and BLHeli_S, for configuration and firmware updating.
 
-See this [wiki page](USB-Linker.md) for a list of USB-linkers you can use. That page also has links to the appropriate USB drivers that you might need to install.
+See this [wiki page](USB-Linker) for a list of USB-linkers you can use. That page also has links to the appropriate USB drivers that you might need to install.
 
 ![](imgs/usblinkerconnection.jpg)
 
@@ -56,7 +56,7 @@ NOTE: the CLI will never exit until you reboot the entire ESC with the USB linke
 
  * `vsplitmode` is defaulted to the weakest mode that is easy to use, you might want to try out one of the boost modes
  * `inputmode` is obviously important if you are using CRSF or had problems doing the input wiring
- * `phasemap` is important because you don't know which motor output phase is the default common-shared phase (see [this guide](Finding-Common-Shared-Phase.md))
+ * `phasemap` is important because you don't know which motor output phase is the default common-shared phase (see [this guide](Finding-Common-Shared-Phase))
 
 # Using the CLI
 
@@ -106,7 +106,7 @@ This will cause the ESC to enter into the AM32 bootloader.
 | `loadbal       ` | 0       | 0 or 1      | lowers load on common-shared MOSFET |
 | `inputmode     ` | 0       | 0 - 3       | 0 = RC PWM pulse input <br /> 1 = CRSF input <br /> 2 = RC PWM input through SWCLK <br /> 3 = CRSF input through SWCLK |
 | `tankmix       ` | 0       | 0 or 1      | enables arcade tank drive mixing |
-| `phasemap      ` | 1       | 1 - 3       | selects which one of the three phases is used as the [common-shared phase](Finding-Common-Shared-Phase.md) |
+| `phasemap      ` | 1       | 1 - 3       | selects which one of the three phases is used as the [common-shared phase](Finding-Common-Shared-Phase) |
 | `baud          ` | 0       |             | baud rate used for CRSF <br /> 0 means default (420000) <br /> useful for taking commands from slower microcontrollers |
 | `channel_1     ` | 1       | 0 - 16      | which CRSF channel is the 1st channel, 0 = unassigned |
 | `channel_2     ` | 2       | 0 - 16      | which CRSF channel is the 2nd channel, 0 = unassigned |
@@ -126,9 +126,9 @@ This will cause the ESC to enter into the AM32 bootloader.
 | `disarmtime    ` | 3000    | 0 - uint32  | number of milliseconds of signal loss before going into disarmed state <br /> setting 0 means **never** |
 | `templim       ` | 0       | 0 - 255     | temperature limit in degrees-Celcius <br /> setting 0 means limit disabled |
 | `currlim       ` | 0       | 0 - 255     | current limit in milliamps <br /> setting 0 means limit disabled |
-| `voltlim       ` | 0       | 0 - 65535   | low battery voltage limit in millivolts <br /> setting 0 means limit disabled <br /> please read [this guide](current-limiting-and-low-battery-limit.md) to understand this item |
-| `cellmaxvolt   ` | 0       | 0 - 65535   | per cell maximum voltage in millivolts <br /> setting 0 means "use absolute limit instead" <br /> please read [this guide](current-limiting-and-low-battery-limit.md) to understand this item |
-| `lowbattstretch` | 0       | 0 - 65535   | determines if reaching the low-battery limit will stop the motors or simply slow it down <br /> please read [this guide](current-limiting-and-low-battery-limit.md) to understand this item |
+| `voltlim       ` | 0       | 0 - 65535   | low battery voltage limit in millivolts <br /> setting 0 means limit disabled <br /> please read [this guide](current-limiting-and-low-battery-limit) to understand this item |
+| `cellmaxvolt   ` | 0       | 0 - 65535   | per cell maximum voltage in millivolts <br /> setting 0 means "use absolute limit instead" <br /> please read [this guide](current-limiting-and-low-battery-limit) to understand this item |
+| `lowbattstretch` | 0       | 0 - 65535   | determines if reaching the low-battery limit will stop the motors or simply slow it down <br /> please read [this guide](current-limiting-and-low-battery-limit) to understand this item |
 | `voltdiv       ` | ????    | 0 - uint32  | hardware voltage divider adjustment <br /> default is dependant of hardware, do not adjust if you don't need to |
 | `curroffset    ` | ????    | 0 - uint32  | hardware current sensor offset adjustment <br /> default is dependant of hardware, do not adjust if you don't need to |
 | `currscale     ` | ????    | 0 - uint32  | hardware current sensor scaling adjustment <br /> default is dependant of hardware, do not adjust if you don't need to |
@@ -169,6 +169,6 @@ The command is `hwtest`, using it will enter into a test mode, it will ask you t
  * key `c` will help you do current sensor calibration
  * key `p` will help you do test phase mapping
 
-[Please see this sensor-calibration guide](Sensor-Calibration.md)
+[Please see this sensor-calibration guide](Sensor-Calibration)
 
-[Please see this hardware guide](Other-Hardware-Hacking.md) for information on finding the common-shared phase
+[Please see this hardware guide](Other-Hardware-Hacking) for information on finding the common-shared phase

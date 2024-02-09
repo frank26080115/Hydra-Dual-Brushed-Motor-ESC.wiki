@@ -1,8 +1,8 @@
 Prerequisites:
 
  * Hydra firmware is installed
- * you [understand how to use CLI mode](Configuration.md)
- * you [have performed sensor calibration](Sensor-Calibration.md)
+ * you [understand how to use CLI mode](Configuration)
+ * you [have performed sensor calibration](Sensor-Calibration)
 
 ## Current Limit
 

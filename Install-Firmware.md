@@ -2,7 +2,7 @@
 
 To install, update, and configure Hydra firmware, you must use a USB-linker meant for communicating with ESCs. These are used with AM32, BLHeli_32, and BLHeli_S, for configuration and firmware updating.
 
-See this [wiki page](USB-Linker.md) for a list of USB-linkers you can use. That page also has links to the appropriate USB drivers that you might need to install.
+See this [wiki page](USB-Linker) for a list of USB-linkers you can use. That page also has links to the appropriate USB drivers that you might need to install.
 
 ![](imgs/usblinkerconnection.jpg)
 

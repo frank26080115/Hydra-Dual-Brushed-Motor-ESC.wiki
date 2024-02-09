@@ -6,8 +6,8 @@ Or rather, we are tring to configure the firmware to use the correct MOSFET half
 
 Prerequisites:
 
- * Hydra firmware is [installed](Install-Firmware.md)
- * you understand how to use [CLI mode for configuration](Configuration.md)
+ * Hydra firmware is [installed](Install-Firmware)
+ * you understand how to use [CLI mode for configuration](Configuration)
  * you have a multimeter and knows how to measure voltage
 
 Setup your measurement like this:
