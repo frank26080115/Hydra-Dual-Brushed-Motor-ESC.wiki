@@ -12,11 +12,11 @@ To deliver the full voltage to the motors, they have to be wired in the correct 
 
 If the behavior is not correct, then the `phasemap` can be changed through the CLI. The command is `phasemap <num>` where `<num>` should be a number that is 1 or 2 or 3. For example, `phasemap 1`. Change it until it works.
 
-(refer to the [page on configuration](configuration.md), and the [guide of finding the phasemap value](finding-common-shared-phase.md))
+(refer to the [page on configuration](Configuration.md), and the [guide of finding the phasemap value](Finding-Common-Shared-Phase.md))
 
 ## How to Find the Telemetry and SWD Signal Pads
 
-These signals will be useful later. This is the sort version of the guide. For [a longer guide on how to find these signals, click here.](other-hardware-hacking.md)
+These signals will be useful later. This is the sort version of the guide. For [a longer guide on how to find these signals, click here.](Other-Hardware-Hacking.md)
 
 The telemetry signal, if it exists, is typically very close to the main signal input. It might be labelled with a `T` or with a word that starts with `T`.
 
@@ -65,4 +65,4 @@ Here's a table of modes and their numbers:
 | RC using SWCLK   |   2 |
 | CRSF using SWCLK |   3 |
 
-(refer to the [page on configuration](configuration.md))
+(refer to the [page on configuration](Configuration.md))
