@@ -24,7 +24,7 @@ note: Hydra firmware does not ever actually provide telemetry, this functionalit
 
 ![](imgs/neutronrcpins.jpg)
 
-The SWD signals are called SWDIO and SWCLK. These either appear as a pair or in a group of 4. If you are using one of the ESCs that is officially supported, you should not need to look for these. But there is a [guide on finding these pads here](Other-Hardware-Hacking.md)
+The SWD signals are called SWDIO and SWCLK. These either appear as a pair or in a group of 4. If you are using one of the ESCs that is officially supported, you should not need to look for these. But there is a [guide on finding these pads here](Other-Hardware-Hacking)
 
 ## For RC PWM Pulse Inputs
 
