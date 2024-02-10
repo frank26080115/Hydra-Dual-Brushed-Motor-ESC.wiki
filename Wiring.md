@@ -16,17 +16,15 @@ If the behavior is not correct, then the `phasemap` can be changed through the C
 
 ## How to Find the Telemetry and SWD Signal Pads
 
-These signals will be useful later. This is the sort version of the guide. For [a longer guide on how to find these signals, click here.](Other-Hardware-Hacking)
-
 The telemetry signal, if it exists, is typically very close to the main signal input. It might be labelled with a `T` or with a word that starts with `T`.
 
 note: Hydra firmware does not ever actually provide telemetry, this functionality simply does not exist and I do not plan on adding it.
 
-The SWD signals are called SWDIO and SWCLK. These either appear as a pair or in a group of 4. The diagrams below have the SWCLK signal indicated.
-
 ![](imgs/repeatam32pins.jpg)
 
 ![](imgs/neutronrcpins.jpg)
+
+The SWD signals are called SWDIO and SWCLK. These either appear as a pair or in a group of 4. If you are using one of the ESCs that is officially supported, you should not need to look for these. But there is a [guide on finding these pads here](Other-Hardware-Hacking.md)
 
 ## For RC PWM Pulse Inputs
 

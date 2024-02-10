@@ -81,6 +81,15 @@ Here's another example, the `SWC` is hard to read, but you can read `SWD` and ju
 
 ![](imgs/findswdsignals4.jpg)
 
+To solder to these pads, thin 30 AWG wire is recommended, preferably with a kynar insulating jacket. Once soldered, it's a good idea to secure the delicate wire with glue.
+
+![](imgs/DSC24020904958e.jpg)
+
+![](imgs/DSC24020904957e.jpg)
+
+![](imgs/DSC24020904960e.jpg)
+
+
 # Finding the Common-Shared Phase
 
 I have moved the [guide on this topic to a separate page, please click here](Finding-Common-Shared-Phase)
