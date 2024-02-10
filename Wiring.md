@@ -38,15 +38,13 @@ If there is no telemetry solder-pad, then use the SWCLK pad. (you can short SWDI
 
 ## For CRSF Inputs
 
-If the ESC is using `GPIO PA2` as the main signal input, then the CRSF input is the main signal input. Connect it to your receiver's CRSF output (TX) signal.
-
-![](imgs/examplecircuit3.png)
-
-If the ESC is NOT using `GPIO PA2` as the main signal input, then the CRSF input can use the telemetry solder-pad.
+If there is a telemetry pad, then use it for the CRSF signal
 
 ![](imgs/examplecircuit2.png)
 
-(99% of the time, if a telemetry solder-pad exists, it means that you should use it for CRSF)
+If the telemetry signal is missing, and the ESC is using `GPIO PA2` as the main signal input, then the CRSF input is the main signal input. Connect it to your receiver's CRSF output (TX) signal.
+
+![](imgs/examplecircuit3.png)
 
 If there is no telemetry solder-pad and the ESC is not using `GPIO PA2` as the main signal input, then use the SWCLK pad. (you can short SWDIO to SWCLK if you are unsure which one is which)
 
