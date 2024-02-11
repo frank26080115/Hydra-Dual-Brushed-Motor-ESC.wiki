@@ -12,6 +12,8 @@ The default settings should have a `curlimkp` (current limit PID loop's kP) valu
 
 If you want to operate at the current limit frequently or for long durations, then lower `curlimkp` and also have a slightly lower `currlim`.
 
+There are two motors and only one current sensor, so please specify the current limit as the combined limit for both motors. For example, if you want to limit each motor at 4A, then please specify `currlim` as `8000`. The firmware will automatically apply the correct limit as appropriate. For example, if you are only using one motor instead of two, the firmware will apply a limit of `4000` automatically even though `currlim` is set to 8000.
+
 ## Low Battery Voltage Limit
 
 The ESC can be configured to detect low battery in different ways, and react in different ways.

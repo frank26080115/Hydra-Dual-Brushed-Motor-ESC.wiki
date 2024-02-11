@@ -23,7 +23,7 @@ If the AM32 bootloader is not preloaded, then this is much more difficult, you c
 
 ![](imgs/whichmcu.png)
 
-You just need to look at the chip very closely. It will say `F051K6` or `G071GB` or `F421` on there.
+You just need to look at the chip very closely. It will say `F051K6` or `G071GB` or `AT32F421` on there.
 
 # Determining the LED
 

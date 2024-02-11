@@ -1,3 +1,11 @@
+## Competitively Focused
+
+This firmware is primarily a pet hobby project with a focus on insect class combat robotics. There is no calibration mode or configuration mode that uses the throttle inputs, like most other ESCs. In the middle of a competitive match, even after a brownout or voltage spike, the ESC will recover very quickly and never get into a calibration state becaus the throttle was detected as high when the reboot occurred. The human driver does not need to frantically try to listen to the motor beeps to exit the calibration mode or configuration mode, and there's no chance of a setting being reconfigured just because a brownout happened at the exact wrong time.
+
+This is why entering the CLI configuration mode requires the radio receiver to be completely disconnected for a full 10 seconds upon boot. It is not just checking if there's no signal, it is actually checking if the wire is physically disconnected. This is a great way of determining that the user's truly intended to enter CLI configuration mode.
+
+(if your wire got cut in the middle of a robot fight, then you've lost the match anyways)
+
 ## Voltage Splitting Mode
 
 Please recall what you have already read from the main [README](../blob/master/README.md) about the principle of operation and the caveats.
@@ -74,7 +82,7 @@ Once the current limit has been reached, the voltage supplied to the motors will
 
 Please read the guide on [sensor calibration](Sensor-Calibration) and then the [dedicated page on current limiting](Current-Limiting-and-Low-Battery-Limit). (sensor calibration is only required if the official release firmware does not include calibration for that particular ESC)
 
-Caveat: These ESCs only feature one current sensor because they were only designed to drive one motor. We are driving two motors, so the sensor is sensing the total combined current draw from two motors. When current limiting is being applied, the voltage is dropped for both motors simultaneously.
+Caveat: These ESCs only feature one current sensor because they were only designed to drive one motor. We are driving two motors, so the sensor is sensing the total combined current draw from two motors. When current limiting is being applied, the voltage is dropped for both motors simultaneously. If one motor is using more power than another, the current limit is automatically temporarily lowered automatically.
 
 ## Low Battery Voltage Limit
 

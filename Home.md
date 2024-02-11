@@ -7,13 +7,13 @@ Welcome to the Wiki!
  * [Wiring](Wiring)
  * [Install Firmware](Install-Firmware)
  * [Configuration](Configuration)
+ * [Features](Features)
 
 ## Next Steps
 
  * [Sensor Calibration](Sensor-Calibration)
  * [Current Limiting and Low Battery Limit](Current-Limiting-and-Low-Battery-Limit)
  * [Finding the Common-Shared Phase](Finding-Common-Shared-Phase)
- * [Fancy Features](Fancy-Features)
 
 ## Helpful
 

@@ -137,11 +137,11 @@ This will cause the ESC to enter into the AM32 bootloader.
 | `curlimki      ` | 0       | sint32      | PID constant I for the current limiting feature <br /> do not adjust |
 | `curlimkd      ` | 100     | percentage  | PID constant D for the current limiting feature <br /> do not adjust, 100% is default and ideal |
 
-There are other items that are not always used, they are described in other usage guides, maybe the page on [fancy features](Fancy-Features)
+There are other items that are not always used, they are described in other usage guides, including the page on [fancy features](Features)
 
 ## Changing Settings On-The-Fly
 
-The voltage splitting mode and the braking mode can also be assigned to CRSF channels so that they can be adjusted on-the-fly. Please see [this page](Fancy-Features) about how.
+The voltage splitting mode and the braking mode can also be assigned to CRSF channels so that they can be adjusted on-the-fly. Please see [this page](Features) about how.
 
 # Advanced Commands
 
