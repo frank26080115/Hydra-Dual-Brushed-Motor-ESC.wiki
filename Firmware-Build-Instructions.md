@@ -48,6 +48,7 @@ Helpful debugging constants:
  * `DEBUG_PRINT` will activate `dbg_printf` statements throughout the code
  * `DEBUG_EVENTCNT` will activate code that tracks how many times a particular event has occured. Get these counts using `uint32_t dbg_evntcnt_get(uint8_t id)` where `id` is one of the `DBGEVNTID_` enum items. See `debug_tools.h` for a list
  * `DEBUG_PINTOGGLE` will cause some pins to change state on certain events, useful for debugging timing using a logic analyzer attached to those pins.
+ * `SIMULATE_*` will allow a 3rd CRSF input channel to inject sensor data for simulation. For example, to simulate over-current situations, use `SIMULATE_CURRENT_LIMIT`, the input channel 3 will override the data from the current sensor ADC.
 
 # Using IDE
 
