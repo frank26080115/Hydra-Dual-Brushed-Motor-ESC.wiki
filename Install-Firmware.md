@@ -1,3 +1,9 @@
+# Required: AM32
+
+Installation using these steps will only work if AM32 is installed on the ESC, as it is using the AM32 bootloader to perform the firmware update.
+
+Please purchase a [ESC with AM32 pre-installed](ESCs-with-AM32-already-installed), or manually install AM32 with [these instructions](Install-AM32).
+
 # Required: USB Linker
 
 To install, update, and configure Hydra firmware, you must use a USB-linker meant for communicating with ESCs. These are used with AM32, BLHeli_32, and BLHeli_S, for configuration and firmware updating.
