@@ -30,7 +30,7 @@ This sequence activates the AM32 bootloader. If you connect it in a different se
 
 ## Get the firmware *.hex file
 
-Download (or build) the appropriate firmware for your particular ESC, in the form of a `*.hex` file. See the firmware release download page.
+Download (or build) the appropriate firmware for your particular ESC, in the form of a `*.hex` file. See the [firmware release download page](https://github.com/frank26080115/Hydra-Dual-Brushed-Motor-ESC/releases).
 
 ## Windows
 
