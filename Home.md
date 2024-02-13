@@ -11,9 +11,9 @@ Welcome to the Wiki!
 
 ## Next Steps
 
+ * [Finding the Common-Shared Phase](Finding-Common-Shared-Phase)
  * [Sensor Calibration](Sensor-Calibration)
  * [Current Limiting and Low Battery Limit](Current-Limiting-and-Low-Battery-Limit)
- * [Finding the Common-Shared Phase](Finding-Common-Shared-Phase)
 
 ## Helpful
 
