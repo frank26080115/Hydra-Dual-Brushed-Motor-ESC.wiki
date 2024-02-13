@@ -22,6 +22,7 @@
 
  * [Install AM32](Install-AM32)
  * [Direct PWM Mode](Direct-PWM-Mode)
+ * [Other Hardware Hacking](Other-Hardware-Hacking)
 
 ## Fun
 
