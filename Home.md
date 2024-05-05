@@ -8,6 +8,7 @@ Welcome to the Wiki!
  * [Install Firmware](Install-Firmware)
  * [Configuration](Configuration)
  * [Features](Features)
+ * [Common Problems and Solutions](Common-Problems-and-Solutions)
 
 ## Next Steps
 
